@@ -39,7 +39,7 @@ An employee lifecycle solution that coordinates HR, IT and Facilities when someo
 | Platform | ServiceNow Personal Developer Instance (PDI) |
 | Author | SUNIL KUMAR |
 | ServiceNow release | AUSTRALIA  |
-| Repository | `servicenow-project-04-employee-onboarding` |
+| Repository | `employee-onboarding` |
 
 ## Business problem
 
