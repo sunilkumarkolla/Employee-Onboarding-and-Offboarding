@@ -1,0 +1,12 @@
+flowchart TD
+  S0["HR submits request"]
+  S1["Templates read by type"]
+  S2["Tasks created"]
+  S3["Teams complete tasks"]
+  S4["All closed?"]
+  S5["Request closed"]
+  S0 --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> S5

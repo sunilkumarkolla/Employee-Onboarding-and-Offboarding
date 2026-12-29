@@ -1,0 +1,5 @@
+u_type,u_title,u_group,u_active
+join,Create accounts,Service Desk,true
+join,Issue laptop,Hardware,true
+leave,Disable accounts,Service Desk,true
+leave,Recover assets,Hardware,true
