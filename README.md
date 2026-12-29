@@ -33,12 +33,12 @@ An employee lifecycle solution that coordinates HR, IT and Facilities when someo
 
 | Item | Details |
 |---|---|
-| Project | 04: Employee Onboarding and Offboarding |
+| Project | Employee Onboarding and Offboarding |
 | Category | Platform |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | SUNIL KUMAR |
+| ServiceNow release | AUSTRALIA  |
 | Repository | `servicenow-project-04-employee-onboarding` |
 
 ## Business problem
